@@ -39,6 +39,7 @@ export async function httpCall<ResponseType = AppResponse>(
   url: string,
   options?: HttpOptionsType,
 ): Promise<ApiReturn<ResponseType>> {
+  console.log("ENV CHECK:", import.meta.env.PUBLIC_API_URL);
   const fullUrl = url.startsWith('http')
     ? url
     : `${import.meta.env.PUBLIC_API_URL}${url}`;

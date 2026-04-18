@@ -23,9 +23,11 @@ const codeBlockClassName = cn(
   '[&_code]:overflow-x-auto',
   '[&_code]:no-scrollbar',
   '[&_code]:bg-transparent',
+  '[&_.line]:block',
+  '[&_.line]:static',
+  '[&_.line]:z-auto',
   '[&_.line]:px-3',
   '[&_.line]:w-full',
-  '[&_.line]:relative',
   '[&_.line]:min-h-5',
 );
 
